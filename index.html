@@ -34,7 +34,7 @@
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
   "name": "Leads by Danny",
-  "description": "I build websites and run Google Ads campaigns for home service businesses — plumbers, HVAC, electricians, roofers, landscapers.",
+  "description": "I build websites and run Google Ads and Meta ads for home service businesses, Shopify brands and local businesses.",
   "url": "https://leadsbydanny.com/",
   "telephone": "+19453601274",
   "email": "dannymit16@gmail.com",
@@ -166,6 +166,8 @@
 
   section{ padding: 64px 0; border-bottom: 1px solid var(--border); }
   section:last-of-type{ border-bottom: none; }
+  section.wrap{ padding: 64px 24px; }
+  .hero.wrap{ padding-top: 56px; }
 
   /* ---------- Scroll progress ---------- */
   .scroll-progress{
@@ -252,6 +254,8 @@
     letter-spacing: 0.05em;
   }
   .header-blog-link:hover{ color: var(--accent); }
+  @media (max-width: 520px){ .header-services-link{ display:none; } }
+  @media (max-width: 430px){ .header-left .header-blog-link{ display:none; } .header-inner{ padding: 14px 16px; } .header-left{ gap: 12px; } .wordmark{ font-size: 19px; } .header-phone{ font-size: 12.5px; padding: 7px 9px; } }
   .wordmark{
     font-family: var(--font-display);
     font-weight: 800;
@@ -777,6 +781,17 @@
   .pay-note{ font-size: 13px; color: var(--text-muted); margin-top: 4px; }
   .pay-note.is-visible{ color: var(--accent); font-weight: 600; }
 
+  /* ---------- Audience picker ---------- */
+  .aud-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+  @media (max-width: 760px){ .aud-grid{ grid-template-columns:1fr; } }
+  .aud-card{ display:flex; flex-direction:column; gap:8px; padding:22px; border:1px solid var(--border); border-radius:6px; background:var(--surface); text-decoration:none; transition:border-color .2s ease, transform .2s ease, box-shadow .2s ease; }
+  .aud-card:hover{ border-color:var(--accent); transform:translateY(-2px); box-shadow:var(--shadow); }
+  .aud-card .eyebrow{ color:var(--accent); }
+  .aud-card h3{ font-size:22px; letter-spacing:0; }
+  .aud-card p{ color:var(--text-muted); font-size:14.5px; }
+  .aud-card .go{ margin-top:auto; padding-top:6px; font-family:var(--font-mono); font-size:13px; font-weight:600; color:var(--accent); }
+  .footer-links{ display:flex; flex-wrap:wrap; gap:16px; }
+
   /* ---------- Footer ---------- */
   footer{ padding: 40px 0 56px; }
   .footer-inner{
@@ -805,6 +820,7 @@
   <div class="header-inner">
     <div class="header-left">
       <div class="wordmark">Leads<span>By</span>Danny</div>
+      <a class="header-blog-link header-services-link" href="#who">Services</a>
       <a class="header-blog-link" href="blog/">Blog</a>
     </div>
     <a class="header-phone magnetic" href="tel:+19453601274">(945) 360-1274</a>
@@ -856,6 +872,34 @@
       </div>
     </div>
   </div>
+
+  <section id="who" class="wrap reveal">
+    <div class="section-head">
+      <p class="eyebrow">Who I Help</p>
+      <h2>Pick your kind of business.</h2>
+      <p>Same approach for all three: I set it up myself, track every lead, and report in plain English.</p>
+    </div>
+    <div class="aud-grid">
+      <a class="aud-card" href="home-services/">
+        <span class="eyebrow">Home Services</span>
+        <h3>Garage doors, glass, cleaning, HVAC &amp; more</h3>
+        <p>Google Ads and websites that turn searches into booked jobs — from a guy who owns home service companies.</p>
+        <span class="go">Free Google Ads check-up →</span>
+      </a>
+      <a class="aud-card" href="ecommerce/">
+        <span class="eyebrow">E-commerce</span>
+        <h3>Shopify &amp; online brands</h3>
+        <p>Facebook, Instagram and Google Shopping ads with tracking that matches your real sales.</p>
+        <span class="go">Free store &amp; ads audit →</span>
+      </a>
+      <a class="aud-card" href="local-business/">
+        <span class="eyebrow">Local Business</span>
+        <h3>Restaurants, shops &amp; studios</h3>
+        <p>Google Maps, “near me” ads and local social ads that bring nearby customers through the door.</p>
+        <span class="go">Free visibility check →</span>
+      </a>
+    </div>
+  </section>
 
   <section class="wrap reveal">
     <div class="section-head">
@@ -945,7 +989,8 @@
         <h3>Danny</h3>
         <span class="founder-role">Owner &amp; Operator</span>
         <p>When you call, you get me — not a rotating cast of account managers reading from a script.</p>
-        <p>I build websites and run Google Ads for one kind of business: home service companies. Plumbers, electricians, HVAC, roofing, landscaping — trades where a missed call is a missed job.</p>
+        <p>I also own and run home service companies myself — Stability Garage Doors, American Glass Solutions and Tropical Slide. I build their sites and run their Google Ads every day, so I test everything with my own money first.</p>
+        <p>Most of my clients are home service companies — trades where a missed call is a missed job. I also run ads for Shopify brands and local businesses.</p>
         <p>You'll always know exactly what I'm doing with your money and why, because that's how I'd want to be treated as a customer too.</p>
       </div>
     </div>
@@ -1006,7 +1051,7 @@
     </div>
     <div class="honest-box">
       <p><strong>I've been building websites and running Google Ads since 2017</strong> — the sites in the slider above are a few recent projects, not a one-off portfolio piece.</p>
-      <p>What's new is the focus: Leads by Danny is built specifically for home service businesses — plumbers, HVAC, electricians, roofers — instead of spreading across every industry. You get someone who already knows how to build and run this stuff, now aimed entirely at your kind of business.</p>
+      <p>What's different is that I run my own businesses on the same playbook — home service companies and online stores. You get someone who spends his own money on ads every week, not someone learning on your budget.</p>
       <p>The 30-day guarantee below isn't a new-business plea for trust. It's because I know this works, and I'd rather prove it than ask you to take my word for it.</p>
     </div>
   </section>
@@ -1040,12 +1085,12 @@
       <p>Then you cancel after 30 days and owe nothing further. I'd genuinely rather find that out fast than have you stuck paying for something that isn't bringing in jobs.</p>
     </details>
     <details>
-      <summary>Do you only work with plumbers and HVAC companies?</summary>
-      <p>Those are common, but I work with most home service trades — electrical, roofing, landscaping, garage doors, pest control, and similar. If people search for it when something in their house breaks, it's probably a fit.</p>
+      <summary>Do you only work with home service companies?</summary>
+      <p>Home service is my main focus — garage doors, glass, cleaning, HVAC, plumbing, electrical, roofing, landscaping, pest control and similar. I also run ads for <a href="ecommerce/">Shopify &amp; online brands</a> and <a href="local-business/">restaurants, shops and other local businesses</a>.</p>
     </details>
     <details>
       <summary>What's your service area?</summary>
-      <p>I focus on one metro area at a time so I actually know it well, instead of spreading thin everywhere. Reach out and I'll tell you straight away if I'm currently taking clients where you're located.</p>
+      <p>I work with businesses across the US — it's all done online. Reach out and I'll tell you straight away whether your market looks worth it.</p>
     </details>
   </section>
 
@@ -1221,8 +1266,12 @@
 <footer class="wrap">
   <div class="footer-inner">
     <div class="wordmark">Leads<span>By</span>Danny</div>
-    <a href="blog/" class="header-blog-link">Blog</a>
-    <span class="meta">leadsbydanny.com</span>
+    <nav class="footer-links">
+      <a href="home-services/" class="header-blog-link">Home Services</a>
+      <a href="ecommerce/" class="header-blog-link">E-commerce</a>
+      <a href="local-business/" class="header-blog-link">Local Business</a>
+      <a href="blog/" class="header-blog-link">Blog</a>
+    </nav>
   </div>
 </footer>
 
